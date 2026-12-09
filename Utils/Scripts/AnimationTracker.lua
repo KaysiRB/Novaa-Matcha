@@ -1,7 +1,7 @@
 local HttpService = game:GetService("HttpService")
 local offsets
 
-for _, url in ipairs({"https://offsets.imtheo.lol/Offsets.json", "https://artxficial.dev/misc/theo", "https://raw.githubusercontent.com/KaysiRB/Novaa-Matcha/refs/heads/main/Utils/70bb79661b974de9-offsets.json"}) do
+for _, url in ipairs({"https://raw.githubusercontent.com/KaysiRB/Novaa-Matcha/refs/heads/main/Utils/70bb79661b974de9-offsets.json"}) do
     local success, result = pcall(function() 
         local data = HttpService:JSONDecode(game:HttpGet(url)) 
         return data.Offsets or data 
